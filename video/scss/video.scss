@@ -1,0 +1,498 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+}
+
+nav {
+    .container {
+        max-width: 1200px;
+        width: 100%;
+        margin: 0 auto;
+
+        .navigation {
+            margin-top: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+
+            .menu {
+                display: none;
+            }
+
+            .logo2 {
+                display: none;
+            }
+
+            .right {
+                max-width: 544px;
+                width: 100%;
+                display: flex;
+                justify-content: space-between;
+
+                .phone_number {
+                    width: 245px;
+                    display: flex;
+                    justify-content: space-between;
+
+                    h4 {
+                        font-weight: 500;
+                        font-size: 25px;
+                        line-height: 26px;
+                        color: #424242;
+                    }
+
+                    img {
+                        width: 28px;
+                        height: 28px;
+                    }
+                }
+
+                .icons {
+                    width: 85px;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    .instagram {
+                        width: 29px;
+                        height: 29px;
+                    }
+
+                    .facebook {
+                        width: 28px;
+                        height: 28px;
+                        padding-left: 2px;
+                    }
+                }
+
+                .russia {
+                    display: flex;
+                    align-items: center;
+
+                    img {
+                        width: 41px;
+                        height: 41px;
+                    }
+
+                    .row {
+                        width: 11px;
+                        height: 6.27px;
+                        padding-left: 14px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.line {
+    width: 100%;
+    height: 1px;
+    background: #55A63080;
+    margin-top: 8.5px;
+}
+
+.portal {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 22.5px;
+
+    ul {
+        max-width: 1200px;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        list-style: none;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 26px;
+        color: #424242;
+
+        li {
+            cursor: pointer;
+
+            a {
+                text-decoration: none;
+                color: #424242;
+            }
+        }
+    }
+}
+
+.video {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 85px;
+
+    h1 {
+        font-weight: 600;
+        font-size: 35px;
+        line-height: 52px;
+        text-align: center;
+        color: #424242;
+    }
+
+    .lesson {
+        max-width: 1200px;
+        width: 100%;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 60px;
+        gap: 20px;
+
+        .left {
+            h5 {
+                font-weight: 500;
+                font-size: 20px;
+                line-height: 32px;
+                color: #55A630;
+            }
+
+            .hg {
+                padding-top: 63px;
+            }
+
+            h2 {
+                max-width: 520px;
+                width: 100%;
+                color: #424242;
+                font-weight: 500;
+                font-size: 35px;
+                line-height: 50px;
+                padding-top: 15px;
+            }
+
+            button {
+                width: 320px;
+                height: 55px;
+                border: 0;
+                color: #FFFFFF;
+                background: #55A630;
+                font-family: "Montserrat";
+                font-weight: 600;
+                font-size: 18px;
+                cursor: pointer;
+                margin-top: 20px;
+            }
+        }
+
+        .right {
+            h5 {
+                display: none;
+                font-weight: 500;
+                font-size: 20px;
+                line-height: 32px;
+                color: #55A630;
+            }
+
+            button {
+                width: 320px;
+                height: 55px;
+                border: 0;
+                color: #FFFFFF;
+                background: #55A630;
+                font-family: "Montserrat";
+                font-weight: 600;
+                font-size: 18px;
+                cursor: pointer;
+                margin-top: 20px;
+                display: none;
+            }
+        }
+    }
+}
+
+.another {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 185px;
+
+    h1 {
+        font-weight: 600;
+        font-size: 35px;
+        text-align: center;
+        color: #424242;
+    }
+
+    .videos {
+        max-width: 1200px;
+        width: 100%;
+        margin: 0 auto;
+        margin-top: 75px;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 20px;
+
+        .video {
+            max-width: 487px;
+            width: 100%;
+            height: 551px;
+            margin: 0;
+
+            p {
+                font-weight: 500;
+                font-size: 20px;
+                line-height: 26px;
+                padding-top: 40px;
+                color: #424242;
+            }
+
+            button {
+                width: 320px;
+                height: 55px;
+                border: 0;
+                color: #FFFFFF;
+                background: #55A630;
+                font-family: "Montserrat";
+                font-weight: 600;
+                font-size: 18px;
+                margin-top: 45px;
+                cursor: pointer;
+            }
+        }
+
+        .video2 {
+            max-width: 487px;
+            width: 100%;
+            height: 551px;
+            margin: 0;
+            margin-top: 141px;
+
+            p {
+                font-weight: 500;
+                font-size: 20px;
+                line-height: 26px;
+                padding-top: 40px;
+                color: #424242;
+            }
+
+            button {
+                width: 320px;
+                height: 55px;
+                border: 0;
+                color: #FFFFFF;
+                background: #55A630;
+                font-family: "Montserrat";
+                font-weight: 600;
+                font-size: 18px;
+                margin-top: 45px;
+                cursor: pointer;
+            }
+        }
+    }
+}
+
+.where {
+    width: 100%;
+    height: 774px;
+    display: flex;
+    margin-top: 175px;
+    background: #424242;
+
+    .left {
+        width: 50%;
+
+        img {
+            width: 100%;
+            height: 774px;
+        }
+    }
+
+    .right {
+        padding-left: 70px;
+        align-content: center;
+
+        h3 {
+            font-weight: 700;
+            font-size: 30px;
+            color: #fff;
+            padding-top: 50px;
+        }
+
+        h5 {
+            font-weight: 500;
+            font-size: 25px;
+            color: #FFFFFF;
+            padding-top: 25px;
+        }
+
+        .uls {
+            width: 332px;
+            display: flex;
+            justify-content: space-between;
+
+            ul {
+                font-weight: 500;
+                font-size: 18px;
+                list-style: none;
+                padding-top: 60px;
+                color: #b6b6b6;
+
+                li {
+                    padding-top: 25px;
+                }
+            }
+        }
+
+        .loos {
+            width: 117px;
+            display: flex;
+            justify-content: space-between;
+            margin-top: 85px;
+        }
+
+        h6 {
+            font-weight: 400;
+            font-size: 18px;
+            color: #b6b6b6;
+            padding-top: 48px;
+        }
+    }
+}
+
+@media only screen and (max-width:1095px) {
+    nav {
+        gap: 20px;
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+
+            .navigation {
+                .menu {
+                    display: block;
+                }
+
+                .left {
+                    display: none;
+                }
+
+                .right {
+                    // display: none;
+                    width: 245px;
+
+                    // background: red;
+                    .russia {
+                        display: none;
+                    }
+
+                    .icons {
+                        display: none;
+                    }
+                }
+
+                .logo2 {
+                    display: block;
+                }
+            }
+        }
+    }
+
+    .portal {
+        display: none;
+    }
+
+    .line {
+        display: none;
+    }
+
+}
+
+@media only screen and (max-width:1161px){
+    .where{
+        height: 1530px;
+        flex-direction: column-reverse;
+        text-align: center;
+        .right{
+            .uls{
+                max-width: 332px;
+                width: 100%;
+                margin: 0 auto;
+            }
+            .loos{
+                width: 117px;
+                margin: 0 auto;
+                margin-top: 50px;
+            }
+            h6{
+                margin-bottom: 20px;
+            }
+        }
+        .left{
+            width: 100%;
+        }
+    }
+}
+
+@media only screen and (max-width:993px) {
+    .another{
+        .videos{
+            max-width: 487px;
+            width: 100%;
+            margin: 0 auto;
+            .video{
+                margin-top: 80px;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width:945px) {
+    .video {
+        .lesson {
+            flex-direction: column;
+            text-align: center;
+
+            .left {
+                button {
+                    display: none;
+                }
+
+                .hg {
+                    display: none;
+                }
+            }
+
+            .right {
+                button {
+                    display: block;
+                    margin-left: 140px;
+                }
+
+                .hg {
+                    display: block;
+                    padding-top: 24px;
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (max-width:742px) {
+    nav{
+        .container{
+            .navigation{
+                .right{
+                    display: none;
+                    // .phone_number{
+                    //     display: none;
+                    // }
+                }
+            }
+        }
+    }
+}

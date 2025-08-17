@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+nav .container {
+  max-width: 1201px;
+  width: 100%;
+  margin: 0 auto;
+}
+nav .container .navigation {
+  margin-top: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .container .navigation .right {
+  width: 544px;
+  display: flex;
+  justify-content: space-between;
+}
+nav .container .navigation .right .phone_number {
+  width: 245px;
+  display: flex;
+  justify-content: space-between;
+}
+nav .container .navigation .right .phone_number h4 {
+  font-weight: 500;
+  font-size: 25px;
+  line-height: 26px;
+}
+nav .container .navigation .right .icons {
+  width: 85px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .container .navigation .right .icons .instagram {
+  width: 29px;
+  height: 29px;
+}
+nav .container .navigation .right .icons .facebook {
+  width: 28px;
+  height: 28px;
+  padding-left: 2px;
+}
+nav .container .navigation .right .russia {
+  display: flex;
+  align-items: center;
+}
+nav .container .navigation .right .russia img {
+  width: 41px;
+  height: 41px;
+}
+nav .container .navigation .right .russia .row {
+  width: 11px;
+  height: 6.27px;
+  padding-left: 14px;
+}/*# sourceMappingURL=главный.css.map */

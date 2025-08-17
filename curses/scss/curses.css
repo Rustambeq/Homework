@@ -1,0 +1,975 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+nav .container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+nav .container .navigation {
+  margin-top: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+nav .container .navigation .menu {
+  display: none;
+}
+nav .container .navigation .logo2 {
+  display: none;
+}
+nav .container .navigation .right {
+  max-width: 544px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+nav .container .navigation .right .phone_number {
+  width: 245px;
+  display: flex;
+  justify-content: space-between;
+}
+nav .container .navigation .right .phone_number h4 {
+  font-weight: 500;
+  font-size: 25px;
+  line-height: 26px;
+  color: #424242;
+}
+nav .container .navigation .right .phone_number img {
+  width: 28px;
+  height: 28px;
+}
+nav .container .navigation .right .icons {
+  width: 85px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .container .navigation .right .icons .instagram {
+  width: 29px;
+  height: 29px;
+}
+nav .container .navigation .right .icons .facebook {
+  width: 28px;
+  height: 28px;
+  padding-left: 2px;
+}
+nav .container .navigation .right .russia {
+  display: flex;
+  align-items: center;
+}
+nav .container .navigation .right .russia img {
+  width: 41px;
+  height: 41px;
+}
+nav .container .navigation .right .russia .row {
+  width: 11px;
+  height: 6.27px;
+  padding-left: 14px;
+}
+
+.portal {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 22.5px;
+}
+.portal ul {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 26px;
+  color: #424242;
+}
+.portal ul li {
+  cursor: pointer;
+}
+.portal ul li a {
+  text-decoration: none;
+  color: #424242;
+}
+
+.start {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 45px;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.start .left h5 {
+  font-weight: 500;
+  font-size: 24px;
+  color: #55A630;
+}
+.start .left h1 {
+  max-width: 500px;
+  width: 100%;
+  font-weight: 500;
+  font-size: 42px;
+  color: #424242;
+  padding-top: 15px;
+}
+.start .left .btns {
+  margin-top: 46px;
+}
+.start .left .btns .btn1 {
+  width: 285px;
+  height: 66px;
+  background: #55A630;
+  font-weight: 600;
+  font-family: "Montserrat";
+  font-size: 18px;
+  border: 0;
+  color: #FFFFFF;
+  cursor: pointer;
+}
+.start .left .btns .btn2 {
+  width: 285px;
+  height: 66px;
+  border: 1px solid #55A630;
+  color: #55A630;
+  font-family: "Montserrat";
+  background: transparent;
+  font-weight: 600;
+  font-size: 18px;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+.pismo {
+  max-width: 1200px;
+  width: 100%;
+  height: 503px;
+  margin: 0 auto;
+  background: #D7FFD3;
+  align-content: center;
+  margin-top: 45px;
+}
+.pismo p {
+  max-width: 1050px;
+  width: 100%;
+  margin: 0 auto;
+  font-weight: 500;
+  font-size: 20px;
+  color: #424242;
+}
+.pismo .first {
+  padding-bottom: 20px;
+}
+.pismo .second {
+  padding-top: 25px;
+}
+.pismo .third {
+  padding-top: 30px;
+}
+
+.program {
+  margin-top: 175px;
+}
+.program h1 {
+  font-weight: 600;
+  font-size: 35px;
+  text-align: center;
+  color: #424242;
+}
+.program .days {
+  max-width: 996px;
+  width: 100%;
+  margin: 0 auto;
+  height: 920px;
+  margin-top: 75px;
+  background: #FFFFFF;
+  box-shadow: 0px 4px 10px 0px rgba(198, 198, 198, 0.3019607843);
+}
+.program .days .first {
+  display: flex;
+  align-items: center;
+  padding-top: 25px;
+}
+.program .days .first h1 {
+  padding-left: 40px;
+  font-weight: 500;
+  font-size: 24px;
+  color: #424242;
+}
+.program .days .first p {
+  max-width: 720px;
+  width: 100%;
+  padding-left: 48px;
+  font-weight: 500;
+  font-size: 20px;
+}
+.program .days .theory {
+  padding-top: 33px;
+  padding-left: 165px;
+}
+.program .days .theory h5 {
+  font-weight: 600;
+  font-size: 16px;
+  color: #55A630;
+}
+.program .days .theory .one {
+  max-width: 620px;
+  width: 100%;
+  display: flex;
+  padding-top: 16px;
+  align-items: center;
+}
+.program .days .theory .one h3 {
+  font-weight: 700;
+  font-size: 22px;
+  color: #D4D8DB;
+}
+.program .days .theory .one p {
+  padding-left: 20px;
+  font-weight: 400;
+  font-size: 16px;
+  color: #424242;
+}
+.program .days .training {
+  padding-top: 40px;
+  padding-left: 165px;
+}
+.program .days .training h5 {
+  font-weight: 600;
+  font-size: 16px;
+  color: #55A630;
+}
+.program .days .training .one {
+  display: flex;
+  padding-top: 16px;
+  align-items: center;
+}
+.program .days .training .one h3 {
+  font-weight: 700;
+  font-size: 22px;
+  color: #D4D8DB;
+}
+.program .days .training .one p {
+  padding-left: 20px;
+  font-weight: 400;
+  font-size: 16px;
+  color: #424242;
+}
+.program .days .line {
+  width: 100%;
+  height: 1px;
+  background: #B5B5B5;
+  margin-top: 40px;
+}
+.program .days .second {
+  max-width: 923px;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 47px;
+  display: flex;
+  justify-content: space-between;
+}
+.program .days .second .left {
+  display: flex;
+  align-items: center;
+}
+.program .days .second .left h2 {
+  font-weight: 500;
+  font-size: 24px;
+  color: #424242;
+}
+.program .days .second .left p {
+  max-width: 500px;
+  width: 100%;
+  padding-left: 36px;
+}
+
+.teach h1 {
+  font-weight: 600;
+  font-size: 35px;
+  text-align: center;
+  margin-top: 162px;
+  color: #424242;
+}
+.teach .train {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 75px;
+  gap: 30px;
+}
+.teach .train .tra {
+  max-width: 540px;
+  width: 100%;
+  height: 230px;
+  background: #D7FFD3;
+  align-content: center;
+  padding-left: 39px;
+}
+.teach .train .tra h2 {
+  max-width: 350px;
+  width: 100%;
+  color: #424242;
+  font-weight: 600;
+  font-size: 24px;
+}
+.teach .train .tra .hh {
+  max-width: 420px;
+  width: 100%;
+}
+.teach .train .tra p {
+  max-width: 500px;
+  width: 100%;
+  font-weight: 400;
+  font-size: 22px;
+  padding-top: 17px;
+}
+
+.trainer {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 180px;
+  flex-wrap: wrap;
+}
+.trainer .left h3 {
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 32px;
+  color: #55A630;
+  text-align: center;
+  display: none;
+}
+.trainer .left h1 {
+  font-weight: 600;
+  font-size: 35px;
+  line-height: 42px;
+  color: #424242;
+  text-align: center;
+  padding-top: 13px;
+  display: none;
+}
+.trainer .right h3 {
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 32px;
+  color: #55A630;
+}
+.trainer .right h1 {
+  font-weight: 600;
+  font-size: 35px;
+  line-height: 42px;
+  color: #424242;
+  padding-top: 13px;
+}
+.trainer .right .po {
+  padding-top: 75px;
+}
+.trainer .right p {
+  color: #424242;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 50px;
+}
+
+.much {
+  width: 100%;
+  height: 508px;
+  background: #ECF9EB;
+  background-image: url(../img/bgBird.png);
+  background-repeat: no-repeat;
+  background-size: 538px 364px;
+  background-position: top 50% left 90%;
+  align-content: center;
+  text-align: center;
+  margin-top: 175px;
+}
+.much h1 {
+  font-weight: 500;
+  font-size: 42px;
+  line-height: 52px;
+  color: #424242;
+}
+.much p {
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+  font-weight: 600;
+  font-size: 27px;
+  line-height: 37px;
+  padding-top: 30px;
+  color: #424242;
+}
+.much button {
+  max-width: 320px;
+  width: 100%;
+  height: 55px;
+  background: #55A630;
+  font-family: "Montserrat";
+  font-weight: 600;
+  font-size: 19px;
+  margin-top: 63px;
+  border: 0;
+  color: #FFFFFF;
+  cursor: pointer;
+}
+
+.yesterday {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 175px;
+}
+.yesterday h1 {
+  font-weight: 600;
+  font-size: 35px;
+  text-align: center;
+  color: #424242;
+}
+.yesterday .imgs {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 75px;
+  gap: 20px;
+}
+.yesterday .imgs img {
+  max-width: 350px;
+  width: 100%;
+  margin: 0 auto;
+  max-height: 300px;
+}
+.yesterday .circuts {
+  width: 139px;
+  margin: 0 auto;
+  margin-top: 75px;
+}
+
+.curses {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.curses .curse {
+  max-width: 360px;
+  width: 100%;
+  height: 583px;
+  box-sizing: border-box;
+  box-shadow: 0px 4px 30px 0px rgba(0, 0, 0, 0.0509803922);
+  background-color: #fff;
+  margin-top: 75px;
+}
+.curses .curse .bottom {
+  max-width: 360px;
+  width: 100%;
+  margin-top: 75px;
+}
+.curses .curse .bottom .signup {
+  max-width: 360px;
+  width: 100%;
+  height: 56px;
+  background: #4340B4;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 20px;
+  text-align: center;
+  align-content: center;
+  cursor: pointer;
+}
+.curses .curse .bottom .infa {
+  max-width: 360px;
+  width: 100%;
+  height: 56px;
+  background: rgba(83, 81, 196, 0.1019607843);
+  color: #4340B4;
+  align-content: center;
+  text-align: center;
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 20px;
+  cursor: pointer;
+}
+.curses .curse .top {
+  max-width: 329px;
+  width: 100%;
+  margin: 0 auto;
+  padding-top: 19px;
+  display: flex;
+  justify-content: space-between;
+}
+.curses .curse .top h5 {
+  font-weight: 600;
+  font-size: 18px;
+  color: #424242;
+}
+.curses .curse h3 {
+  max-width: 180px;
+  width: 100%;
+  color: #4340b4;
+  padding-left: 16px;
+  font-weight: 600;
+  font-size: 30px;
+  letter-spacing: -0.4px;
+}
+.curses .curse button {
+  width: 166px;
+  height: 39px;
+  background: #4340b4;
+  border-radius: 9px;
+  font-family: "Montserrat", sans-serif;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 20px;
+  border: 0;
+  margin-left: 16px;
+  margin-top: 23px;
+  cursor: pointer;
+}
+.curses .curse .may {
+  font-weight: 600;
+  font-size: 20px;
+  color: #424242;
+  padding-left: 16px;
+  padding-top: 24px;
+}
+.curses .curse .sister {
+  max-width: 329px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.curses .curse .sister .left {
+  display: flex;
+  align-items: center;
+}
+.curses .curse .sister .left .line {
+  width: 2px;
+  height: 104px;
+  background: #5351C4;
+}
+.curses .curse .sister .left p {
+  max-width: 160px;
+  width: 100%;
+  color: #424242;
+  padding-left: 9px;
+}
+.curses .curse2 {
+  max-width: 360px;
+  width: 100%;
+  max-height: 583px;
+  box-sizing: border-box;
+  box-shadow: 0px 4px 30px 0px rgba(0, 0, 0, 0.0509803922);
+  margin-top: 75px;
+  background-color: #fff;
+}
+.curses .curse2 .bottom {
+  max-width: 360px;
+  width: 100%;
+  margin-top: 75px;
+  width: 100%;
+}
+.curses .curse2 .bottom .signup {
+  max-width: 360px;
+  width: 100%;
+  height: 56px;
+  background: #55A630;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 20px;
+  text-align: center;
+  align-content: center;
+  cursor: pointer;
+}
+.curses .curse2 .bottom .infa {
+  max-width: 360px;
+  width: 100%;
+  height: 56px;
+  background: rgba(83, 81, 196, 0.1019607843);
+  color: #55A630;
+  align-content: center;
+  text-align: center;
+  font-family: Montserrat;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 20px;
+}
+.curses .curse2 .top {
+  max-width: 329px;
+  width: 100%;
+  margin: 0 auto;
+  padding-top: 19px;
+  display: flex;
+  justify-content: space-between;
+}
+.curses .curse2 .top h5 {
+  font-weight: 600;
+  font-size: 18px;
+  color: #424242;
+}
+.curses .curse2 h3 {
+  max-width: 250px;
+  width: 100%;
+  color: #55A630;
+  padding-left: 16px;
+  font-weight: 600;
+  font-size: 30px;
+  letter-spacing: -0.4px;
+}
+.curses .curse2 button {
+  width: 166px;
+  height: 39px;
+  background: #55A630;
+  border-radius: 9px;
+  font-family: "Montserrat", sans-serif;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 20px;
+  border: 0;
+  margin-left: 16px;
+  margin-top: 23px;
+  cursor: pointer;
+}
+.curses .curse2 .may {
+  font-weight: 600;
+  font-size: 20px;
+  color: #424242;
+  padding-left: 16px;
+  padding-top: 24px;
+}
+.curses .curse2 .sister {
+  max-width: 329px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.curses .curse2 .sister .left {
+  display: flex;
+  align-items: center;
+}
+.curses .curse2 .sister .left .line {
+  width: 2px;
+  height: 104px;
+  background: #55A630;
+}
+.curses .curse2 .sister .left p {
+  width: 160px;
+  color: #424242;
+  padding-left: 9px;
+}
+.curses .curse3 {
+  max-width: 360px;
+  width: 100%;
+  max-height: 583px;
+  box-shadow: 0px 4px 30px 0px rgba(0, 0, 0, 0.0509803922);
+  background-color: #fff;
+  margin-top: 75px;
+}
+.curses .curse3 .bottom {
+  max-width: 360px;
+  width: 100%;
+  margin-top: 75px;
+}
+.curses .curse3 .bottom .signup {
+  max-width: 360px;
+  width: 100%;
+  height: 56px;
+  background: #00A896;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 20px;
+  text-align: center;
+  align-content: center;
+  cursor: pointer;
+}
+.curses .curse3 .bottom .infa {
+  max-width: 360px;
+  width: 100%;
+  height: 56px;
+  background: rgba(83, 81, 196, 0.1019607843);
+  color: #00A896;
+  align-content: center;
+  text-align: center;
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 20px;
+  cursor: pointer;
+}
+.curses .curse3 .top {
+  max-width: 329px;
+  width: 100%;
+  margin: 0 auto;
+  padding-top: 19px;
+  display: flex;
+  justify-content: space-between;
+}
+.curses .curse3 .top h5 {
+  font-weight: 600;
+  font-size: 18px;
+  color: #424242;
+}
+.curses .curse3 h3 {
+  max-width: 270px;
+  width: 100%;
+  color: #00A896;
+  padding-left: 16px;
+  font-weight: 600;
+  font-size: 30px;
+  letter-spacing: -0.4px;
+}
+.curses .curse3 button {
+  width: 166px;
+  height: 39px;
+  background: #00A896;
+  border-radius: 9px;
+  font-family: "Montserrat", sans-serif;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 20px;
+  border: 0;
+  margin-left: 16px;
+  margin-top: 23px;
+  cursor: pointer;
+}
+.curses .curse3 .may {
+  font-weight: 600;
+  font-size: 20px;
+  color: #424242;
+  padding-left: 16px;
+  padding-top: 24px;
+}
+.curses .curse3 .sister {
+  max-width: 329px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.curses .curse3 .sister .left {
+  display: flex;
+  align-items: center;
+}
+.curses .curse3 .sister .left .line {
+  width: 2px;
+  height: 104px;
+  background: #00A896;
+}
+.curses .curse3 .sister .left p {
+  width: 160px;
+  color: #424242;
+  padding-left: 9px;
+}
+
+.where {
+  width: 100%;
+  height: 774px;
+  display: flex;
+  margin-top: 175px;
+  background: #424242;
+}
+.where .left {
+  width: 50%;
+}
+.where .left img {
+  width: 100%;
+  height: 774px;
+}
+.where .right {
+  padding-left: 70px;
+  align-content: center;
+}
+.where .right h3 {
+  font-weight: 700;
+  font-size: 30px;
+  color: #fff;
+  padding-top: 50px;
+}
+.where .right h5 {
+  font-weight: 500;
+  font-size: 25px;
+  color: #FFFFFF;
+  padding-top: 25px;
+}
+.where .right .uls {
+  width: 332px;
+  display: flex;
+  justify-content: space-between;
+}
+.where .right .uls ul {
+  font-weight: 500;
+  font-size: 18px;
+  list-style: none;
+  padding-top: 60px;
+  color: #b6b6b6;
+}
+.where .right .uls ul li {
+  padding-top: 25px;
+}
+.where .right .loos {
+  width: 117px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 85px;
+}
+.where .right h6 {
+  font-weight: 400;
+  font-size: 18px;
+  color: #b6b6b6;
+  padding-top: 48px;
+}
+
+@media only screen and (max-width: 1183px) {
+  .start {
+    text-align: center;
+  }
+  .start .left {
+    max-width: 594px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .start .right {
+    width: 100%;
+    height: 202px;
+  }
+  .start .right img {
+    width: 100%;
+    height: 202px;
+  }
+}
+@media only screen and (max-width: 1119px) {
+  .curses .curse3 {
+    max-width: 360px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+@media only screen and (max-width: 742px) {
+  nav .container .navigation .right {
+    display: none;
+  }
+}
+@media only screen and (max-width: 1161px) {
+  .where {
+    height: 1530px;
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .where .right .uls {
+    max-width: 332px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .where .right .loos {
+    width: 117px;
+    margin: 0 auto;
+    margin-top: 50px;
+  }
+  .where .right h6 {
+    margin-bottom: 20px;
+  }
+  .where .left {
+    width: 100%;
+  }
+}
+@media only screen and (max-width: 1095px) {
+  nav {
+    gap: 20px;
+  }
+  nav .container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  nav .container .navigation .menu {
+    display: block;
+  }
+  nav .container .navigation .left {
+    display: none;
+  }
+  nav .container .navigation .right {
+    width: 245px;
+  }
+  nav .container .navigation .right .russia {
+    display: none;
+  }
+  nav .container .navigation .right .icons {
+    display: none;
+  }
+  nav .container .navigation .logo2 {
+    display: block;
+  }
+  .portal {
+    display: none;
+  }
+  .line {
+    display: none;
+  }
+}
+@media only screen and (max-width: 1043px) {
+  .trainer {
+    flex-direction: column;
+  }
+  .trainer .left {
+    max-width: 238px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .trainer .left img {
+    max-width: 238px;
+    width: 100%;
+    height: 251px;
+    border-radius: 100%;
+    margin-top: 50px;
+  }
+  .trainer .left h3 {
+    display: block;
+  }
+  .trainer .left h1 {
+    display: block;
+  }
+  .trainer .right h3 {
+    display: none;
+  }
+  .trainer .right h1 {
+    display: none;
+  }
+  .trainer .right p {
+    max-width: 350px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+@media only screen and (max-width: 739px) {
+  .curses {
+    max-width: 360px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}/*# sourceMappingURL=curses.css.map */
